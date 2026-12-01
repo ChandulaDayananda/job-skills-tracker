@@ -37,7 +37,7 @@ Edit `public/data.json`:
 
 - `skills[]`: `id` (keep stable, progress is keyed by it), `name`, `cat`, `desc`, `check`, `added`.
 - `roles[]`: `must[]` / `nice[]` hold skill ids.
-- `sources[]` and `changelog[]` record which job description files were read.
+- `sources[]` and `changelog[]` record which job description files were read (the changelog is kept in the data but not shown on the site).
 
 Never rename or delete a skill `id`, or the ticks saved against it are lost.
 

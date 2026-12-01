@@ -133,18 +133,6 @@ export default function App() {
           </ul>
         </div>
       )}
-      {data.changelog.length > 0 && (
-        <div className="panel">
-          <h3>Update log</h3>
-          <ul>
-            {[...data.changelog].reverse().map((c, i) => (
-              <li key={i}>
-                <b>{c.date}</b> — {c.text}
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
     </div>
   );
 }
