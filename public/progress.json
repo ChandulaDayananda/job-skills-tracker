@@ -5,9 +5,9 @@
     "at": 1795415481197
   },
   "aws": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 14 AWS, plus AWS Account Administrator work at Mobitel (IAM, budgets, deployment support). Revisit ECS/Lambda depth before an interview. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 14 AWS, plus AWS Account Administrator work at Mobitel (IAM, budgets, deployment support). Revisit ECS/Lambda depth before an interview. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -27,9 +27,9 @@
     "at": 1795408527501
   },
   "cicd": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 10 Jenkins, with Maven, SonarQube and Nexus modules covering the build, quality and artifact stages. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 10 Jenkins, with Maven, SonarQube and Nexus modules covering the build, quality and artifact stages. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -61,9 +61,9 @@
     ]
   },
   "docker": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 11 Docker. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 11 Docker. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -78,9 +78,9 @@
     ]
   },
   "git": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 4 Git. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 4 Git. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -95,9 +95,9 @@
     ]
   },
   "iac": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 15 Terraform, plus Module 13 Ansible for configuration management. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 15 Terraform, plus Module 13 Ansible for configuration management. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -124,9 +124,9 @@
     ]
   },
   "k8s": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 12 Kubernetes. Helm is not listed, so add a Helm chart deploy if a job asks for it. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 12 Kubernetes. Helm is not listed, so add a Helm chart deploy if a job asks for it. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "cv",
@@ -141,9 +141,9 @@
     ]
   },
   "linux": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 2 Linux and Module 3 Shell Scripting, plus Tomcat and Apache HTTP Server modules run on Linux. Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 2 Linux and Module 3 Shell Scripting, plus Tomcat and Apache HTTP Server modules run on Linux. Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "certificate",
@@ -192,9 +192,9 @@
     ]
   },
   "observability": {
-    "done": false,
-    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 16 Monitoring Tools (Grafana and Prometheus). Unmarked for now by you (2026-11-23); proof kept for when you re-tick.",
-    "at": 1795413143293,
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 16 Monitoring Tools (Grafana and Prometheus). Ticked by you (2026-12-01).",
+    "at": 1796101361775,
     "proof": [
       {
         "kind": "certificate",
