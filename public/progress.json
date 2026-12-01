@@ -22,9 +22,21 @@
     ]
   },
   "build-tools": {
-    "done": false,
-    "note": "Partial. From your DevOps Engineer Masters Program certificate (NetXperts): Module 5 Maven covers the Maven half. Gradle (Gallagher asks for it) is still to do.",
-    "at": 1795408527501
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 5 Maven. You've said the program also covered Gradle (not listed on the certificate). Ticked by you (2026-12-01).",
+    "at": 1796101531170,
+    "proof": [
+      {
+        "kind": "certificate",
+        "source": "NetXperts DevOps Engineer Masters Program certificate",
+        "detail": "Module 5 Maven (also Module 9 Nexus for dependency/artifact management)."
+      },
+      {
+        "kind": "project",
+        "source": "NetXperts DevOps Engineer Masters Program",
+        "detail": "Gradle covered in the program (your statement; not named on the certificate)."
+      }
+    ]
   },
   "cicd": {
     "done": true,
@@ -476,5 +488,22 @@
     "done": false,
     "note": "You have integrated PayPal and WebXPay/PayHere gateways (Maga Engineering, personal and university projects). Not ticked: the skill also asks for double-entry ledgers and reconciliation, which you haven't mentioned.",
     "at": 1795412898226
+  },
+  "ci-automation": {
+    "done": true,
+    "note": "From your DevOps Engineer Masters Program certificate (NetXperts): Module 10 Jenkins with Maven, SonarQube and Nexus build/quality/artifact stages. You've said the program also covered this skill, including GitHub Actions (not named on the certificate). Ticked by you (2026-12-01).",
+    "at": 1796101531170,
+    "proof": [
+      {
+        "kind": "certificate",
+        "source": "NetXperts DevOps Engineer Masters Program certificate",
+        "detail": "Module 10 Jenkins, with Module 5 Maven, Module 8 SonarQube and Module 9 Nexus; plus the Projects component."
+      },
+      {
+        "kind": "project",
+        "source": "NetXperts DevOps Engineer Masters Program",
+        "detail": "CI/CD automation and release engineering, including GitHub Actions (your statement; the certificate names Jenkins, not GitHub Actions)."
+      }
+    ]
   }
 }
