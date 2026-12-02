@@ -1,6 +1,5 @@
 import { useState } from "react";
 import { Check } from "./Check";
-import { ProofList } from "./ProofList";
 import { formatYears, minYears, monthsWorked } from "./experience";
 import type { Data, ProgressMap, Role } from "./types";
 
@@ -43,10 +42,8 @@ export function RolesView({ data, progress, onToggle }: Props) {
     return (
       <div className={`rsk${d ? " d" : ""}`} key={id}>
         <Check checked={d} label={s.name} onChange={(v) => onToggle(id, v)} />
-        <div className="t">
+        <div className="t" title={d ? s.check : `Check it off when: ${s.check}`}>
           <b>{s.name}</b>
-          {d && <small>✔ {s.check}</small>}
-          {d && <ProofList proof={progress[id]?.proof} />}
         </div>
       </div>
     );
@@ -123,16 +120,36 @@ export function RolesView({ data, progress, onToggle }: Props) {
                   </div>
                 </div>
                 <div className="detail" hidden={!isOpen}>
-                  <div>
-                    <div className="groupt">Requirements</div>
-                    {r.must.map(row)}
+                  <div className="cols">
+                    {(["have", "missing"] as const).map((side) => {
+                      const want = side === "have";
+                      const must = r.must.filter((id) => skills[id] && isDone(id) === want);
+                      const nice = r.nice.filter((id) => skills[id] && isDone(id) === want);
+                      return (
+                        <section className={`col ${side}`} key={side} aria-label={want ? "Skills you have" : "Skills still missing"}>
+                          <h4 className="colhead">
+                            {want ? "✔ You have" : "✗ Still missing"}
+                            <span>{must.length + nice.length}</span>
+                          </h4>
+                          {must.length + nice.length === 0 && (
+                            <p className="colempty">{want ? "None of these yet." : "Nothing missing. 🎉"}</p>
+                          )}
+                          {must.length > 0 && (
+                            <>
+                              <div className="groupt">Required ({must.length}/{r.must.length})</div>
+                              {must.map(row)}
+                            </>
+                          )}
+                          {nice.length > 0 && (
+                            <>
+                              <div className="groupt">Nice to have ({nice.length}/{r.nice.length})</div>
+                              {nice.map(row)}
+                            </>
+                          )}
+                        </section>
+                      );
+                    })}
                   </div>
-                  {r.nice.length > 0 && (
-                    <div>
-                      <div className="groupt">Nice to have</div>
-                      {r.nice.map(row)}
-                    </div>
-                  )}
                   {r.note && <div className="note">{r.note}</div>}
                 </div>
               </div>
